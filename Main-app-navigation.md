@@ -1,9 +1,9 @@
 1. ApiGateways - directory for gateways (bff) of desktop, mobile and web applications, respectively. The current example implements a web application gateway.
 
-- Web.Bff.StockControl - directory for the web application gateway.
+   - Web.Bff.StockControl - directory for the web application gateway.
   
-   1. tests - tests.
-   2. Web.StockControl.HttpAggregator - a microservice that aggregates all web requests for subsequent redirection using Yarp.ReverseProxy and gRPC to business logic microservice endpoints, which in turn are protected by the IdentityServer4 system.
+    1. tests - tests.
+    2. Web.StockControl.HttpAggregator - a microservice that aggregates all web requests for subsequent redirection using Yarp.ReverseProxy and gRPC to business logic microservice endpoints, which in turn are protected by the IdentityServer4 system.
 
 2. BuildingBlocks - directory for connecting “blocks” of the application.
 
@@ -80,10 +80,10 @@
 #RU
 1. ApiGateways - директория для шлюзов (bff) настольных, мобильных и веб приложений соответственно. В текущем примере реализован шлюз для веб приложений.
 
-- Web.Bff.StockControl - директория для шлюза веб приложений.
+   - Web.Bff.StockControl - директория для шлюза веб приложений.
   
-  1. tests - тесты.
-  2. Web.StockControl.HttpAggregator - микросервис, который агрегирует все веб-запросы для последующего перенаправления с помощью Yarp.ReverseProxy и gRPC в конечные точки микросервисов бизнес-логики, которые в свою очередь защищены системой IdentityServer4.
+    1. tests - тесты.
+    2. Web.StockControl.HttpAggregator - микросервис, который агрегирует все веб-запросы для последующего перенаправления с помощью Yarp.ReverseProxy и gRPC в конечные точки микросервисов бизнес-логики, которые в свою очередь защищены системой IdentityServer4.
 
 2. BuildingBlocks - директория для связующих "блоков" приложения.
 
