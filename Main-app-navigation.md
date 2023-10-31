@@ -2,8 +2,8 @@
 
    - Web.Bff.StockControl - directory for the web application gateway.
   
-    1. tests - tests.
-    2. Web.StockControl.HttpAggregator - a microservice that aggregates all web requests for subsequent redirection using Yarp.ReverseProxy and gRPC to business logic microservice endpoints, which in turn are protected by the IdentityServer4 system.
+     1. tests - tests.
+     2. Web.StockControl.HttpAggregator - a microservice that aggregates all web requests for subsequent redirection using Yarp.ReverseProxy and gRPC to business logic microservice endpoints, which in turn are protected by the IdentityServer4 system.
 
 2. BuildingBlocks - directory for connecting “blocks” of the application.
 
@@ -82,77 +82,77 @@
 
    - Web.Bff.StockControl - директория для шлюза веб приложений.
   
-    1. tests - тесты.
-    2. Web.StockControl.HttpAggregator - микросервис, который агрегирует все веб-запросы для последующего перенаправления с помощью Yarp.ReverseProxy и gRPC в конечные точки микросервисов бизнес-логики, которые в свою очередь защищены системой IdentityServer4.
+     1. tests - тесты.
+     2. Web.StockControl.HttpAggregator - микросервис, который агрегирует все веб-запросы для последующего перенаправления с помощью Yarp.ReverseProxy и gRPC в конечные точки микросервисов бизнес-логики, которые в свою очередь защищены системой IdentityServer4.
 
 2. BuildingBlocks - директория для связующих "блоков" приложения.
 
   - EventBus - директория для шин интеграционных событий.
     
-    1. tests - тесты.
-    2. EventBus - базовая библиотеку шины интеграционных событий, на основании которой можно реализовать нужную Вам шину, например Azure Bus или RabbitMQ и др. В текущем примере реализовна шина RabbitMQ.
-    3. EventBusRabbitMQ - библиотека шины RabbitMQ с обменником недоставленных сообщений.
-    4. IntegrationEventLogEF - библиотека журнала интеграционных событий. Благодаря данной библиотеке, которая в свою очередь предоставляет две таблицы БД, которые создаются в каждом микросервисе и хранят информацию об исходящих и входящих интеграционных событиях, достигается атомарность исходящих интеграционных событий и согласованность данных между микросервисами.
+     1. tests - тесты.
+     2. EventBus - базовая библиотеку шины интеграционных событий, на основании которой можно реализовать нужную Вам шину, например Azure Bus или RabbitMQ и др. В текущем примере реализовна шина RabbitMQ.
+     3. EventBusRabbitMQ - библиотека шины RabbitMQ с обменником недоставленных сообщений.
+     4. IntegrationEventLogEF - библиотека журнала интеграционных событий. Благодаря данной библиотеке, которая в свою очередь предоставляет две таблицы БД, которые создаются в каждом микросервисе и хранят информацию об исходящих и входящих интеграционных событиях, достигается атомарность исходящих интеграционных событий и согласованность данных между микросервисами.
 
 3. Services - директория для микросервисов бизнес логики и библиотек, используемых в этих микросервисах и web api микросервисов UI.
 
   - Common - содержит общие библиотеки для микросервисов бизнес-логики и web api микросервисов UI.
     
-    1. Email.Service - библиотека для отправки писем на почту.  
-    2. FileParser.Service - библиотека парсинга файлов. 
-    3. Service.Common - библиотека которая агрегирует в себе другие общие библиотеки + содержит общие для микросервисов обработчики и модели, в том числе шину интеграционных событий.
+     1. Email.Service - библиотека для отправки писем на почту.  
+     2. FileParser.Service - библиотека парсинга файлов. 
+     3. Service.Common - библиотека которая агрегирует в себе другие общие библиотеки + содержит общие для микросервисов обработчики и модели, в том числе шину интеграционных событий.
 
   - FileStorage - директория микросервиса "файловое хранилище".
     
-    1. tests - тесты.
-    2. FileStorage.API - web api, которое предназначено только для добавления и удаления файлов. Сохранение данных в MongoDB и Redis
+     1. tests - тесты.
+     2. FileStorage.API - web api, которое предназначено только для добавления и удаления файлов. Сохранение данных в MongoDB и Redis
 
   - Identity - директория микросервиса "система аутентификации и авторизации".
     
-    1. tests - тесты.
-    2. Identity.API - web api
-    3. Identity.API.BackgroundTasks - микросервис фоновых задач системы аутентификации и авторизации. Отвечает за публикацию и обработку недоставленных интеграционных событий системы аутентификации и авторизации.
-    4. Identity.API.DAL - библиотека слоя доступа к данным, хранящимся в БД sql. 
-    5. Identity.API.Domain - библиотека доменных моделей. 
-    6. Identity.API.Models - библиотека "обслуживающих" моделей. 
+     1. tests - тесты.
+     2. Identity.API - web api
+     3. Identity.API.BackgroundTasks - микросервис фоновых задач системы аутентификации и авторизации. Отвечает за публикацию и обработку недоставленных интеграционных событий системы аутентификации и авторизации.
+     4. Identity.API.DAL - библиотека слоя доступа к данным, хранящимся в БД sql. 
+     5. Identity.API.Domain - библиотека доменных моделей. 
+     6. Identity.API.Models - библиотека "обслуживающих" моделей. 
 
   - Note - директория микросервиса "Заметки".
     
-    1. tests - тесты.
-    2. Note.API - web api
-    3. Note.API.DAL - библиотека слоя доступа к данным, хранящимся в БД sql. 
-    4. Note.API.Domain - библиотека доменных моделей. 
-    5. Note.API.Models - библиотека "обслуживающих" моделей. 
+     1. tests - тесты.
+     2. Note.API - web api
+     3. Note.API.DAL - библиотека слоя доступа к данным, хранящимся в БД sql. 
+     4. Note.API.Domain - библиотека доменных моделей. 
+     5. Note.API.Models - библиотека "обслуживающих" моделей. 
 
   - Notification - директория микросервиса "Уведомления".
     
-    1. tests - тесты.
-    2. Notification.API - web api, включает в себя Hub signalR
-    3. Notification.API.DAL - библиотека слоя доступа к данным, хранящимся в БД sql. 
-    4. Notification.API.Domain - библиотека доменных моделей. 
-    5. Notification.API.Models - библиотека "обслуживающих" моделей. 
+     1. tests - тесты.
+     2. Notification.API - web api, включает в себя Hub signalR
+     3. Notification.API.DAL - библиотека слоя доступа к данным, хранящимся в БД sql. 
+     4. Notification.API.Domain - библиотека доменных моделей. 
+     5. Notification.API.Models - библиотека "обслуживающих" моделей. 
 
   - PersonalCabinet - директория микросервиса "Личный кабинет".
     
-    1. tests - тесты.
-    2. PersonalCabinet.API - web api
-    3. PersonalCabinet.API.DAL - библиотека слоя доступа к данным, хранящимся в БД sql. 
-    4. PersonalCabinet.API.Domain - библиотека доменных моделей. 
-    5. PersonalCabinet.API.Models - библиотека "обслуживающих" моделей. 
+     1. tests - тесты.
+     2. PersonalCabinet.API - web api
+     3. PersonalCabinet.API.DAL - библиотека слоя доступа к данным, хранящимся в БД sql. 
+     4. PersonalCabinet.API.Domain - библиотека доменных моделей. 
+     5. PersonalCabinet.API.Models - библиотека "обслуживающих" моделей. 
 
   - StockControl - директория микросервиса "Складской учет".
     
-    1. tests - тесты.
-    2. StockControl.API - web api
-    3. StockControl.API.DAL - библиотека слоя доступа к данным, хранящимся в БД sql. 
-    4. StockControl.API.Domain - библиотека доменных моделей. 
-    5. StockControl.API.Models - библиотека "обслуживающих" моделей. 
-    6. StockControl.API.BackgroundTasks - микросервис фоновых задач складского учета. Отвечает за публикацию и обработку недоставленных интеграционных событий системы складского учета.
+     1. tests - тесты.
+     2. StockControl.API - web api
+     3. StockControl.API.DAL - библиотека слоя доступа к данным, хранящимся в БД sql. 
+     4. StockControl.API.Domain - библиотека доменных моделей. 
+     5. StockControl.API.Models - библиотека "обслуживающих" моделей. 
+     6. StockControl.API.BackgroundTasks - микросервис фоновых задач складского учета. Отвечает за публикацию и обработку недоставленных интеграционных событий системы складского учета.
 
 4. UI - директория для микросервисов UI
 
   - StockControlSPA - микросервис SPA UI
-    1. Proxy - настройки nginx.
-    2. tests - тесты.
-    3. WebStockControl.API - микросервис бэкенда, служит для предоставления конечных точек для микросервиса фронта
-    4. wep-stock-control-spa - микросервис фронта
+     1. Proxy - настройки nginx.
+     2. tests - тесты.
+     3. WebStockControl.API - микросервис бэкенда, служит для предоставления конечных точек для микросервиса фронта
+     4. wep-stock-control-spa - микросервис фронта
