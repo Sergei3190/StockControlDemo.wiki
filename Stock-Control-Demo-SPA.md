@@ -10,7 +10,6 @@ Welcome to the StockControlDemo wiki!
 ![личный кабинет](https://github.com/Sergei3190/StockControlDemo/assets/47684735/8a39c564-3f15-452a-b5be-31f0785706db)
 ![лк_с_данными](https://github.com/Sergei3190/StockControlDemo/assets/47684735/e06c8ca2-9759-4162-beaf-c414b2793c65)
 ![справочники](https://github.com/Sergei3190/StockControlDemo/assets/47684735/2fac551b-37f0-4fb0-abb6-303d1b8d4d8b)
-![справочник_номенклатура_без_выбора_удаления](https://github.com/Sergei3190/StockControlDemo/assets/47684735/c7f2ca56-21a5-448e-83f9-b337486ad096)
 ![справочник_номенклатураа_с_выбором_удаления](https://github.com/Sergei3190/StockControlDemo/assets/47684735/94d0b7da-d149-4f45-8b9e-ee9734760754)
 ![уведомления](https://github.com/Sergei3190/StockControlDemo/assets/47684735/e1539abf-a636-406a-9dbf-ad664f868802)
 ![действие](https://github.com/Sergei3190/StockControlDemo/assets/47684735/d2583b04-6ce6-49be-a48c-86a5f018fa91)
